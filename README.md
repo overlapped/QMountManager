@@ -1,5 +1,7 @@
 # QMountManager
 
+[![QMountManager](https://github.com/overlapped/QMountManager/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/overlapped/QMountManager/actions/workflows/build.yml)
+
 **Qt-обертка для libmount с поддержкой сигналов/слотов и многопоточности**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
