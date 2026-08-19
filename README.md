@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)](https://isocpp.org/)
-[![Qt6](https://img.shields.io/badge/Qt-5.15-green.svg)](https://www.qt.io/)
+[![Qt6](https://img.shields.io/badge/Qt-6-green.svg)](https://www.qt.io/)
 
 ## 📋 Описание
 
